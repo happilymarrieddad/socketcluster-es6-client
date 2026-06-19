@@ -37,7 +37,7 @@
     "browserify": "^13.3.0",
     "localStorage": "^1.0.3",
     "mocha": "3.0.2",
-    "socketcluster-server": "^6.3.0",
+    "socketcluster-server": "^20.0.0",
     "uglify-js": "^2.8.29"
   }
 }
